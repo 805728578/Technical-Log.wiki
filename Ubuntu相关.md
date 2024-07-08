@@ -213,6 +213,11 @@ apt install -y  xxx=x.y.z
 #apt install -y  mysql-client=8.0.27-26.9+1ubuntu20.04
 ```
 
+> 查询软件版本
+
+```
+apt-cache madison xx
+```
 > 系统升级
 
 ```
